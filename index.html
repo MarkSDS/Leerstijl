@@ -37,7 +37,7 @@
     <!-- Startscherm -->
     <div id="start-screen" class="flex flex-col items-center justify-center flex-1 p-6 text-center">
         <h1 class="text-2xl font-bold text-wood-dark mb-4">Jouw ideale stagebegeleiding</h1>
-        <p class="mb-6 text-gray-700">Ontdek welke stijl het beste bij jou past door praktijksituaties naar rechts (JA) of links (NEE) te swipen.</p>
+        <p class="mb-6 text-gray-700">Ontdek welke stijl het beste bij jou past! Lees de kaart en schuif weg naar rechts (JA) of links (NEE).</p>
         <input type="number" id="student-number" placeholder="Studentnummer" class="px-4 py-3 border-2 border-wood-medium rounded-lg mb-4 w-full max-w-xs focus:outline-none focus:border-wood-dark text-center text-lg">
         <button id="start-btn" class="bg-wood-dark text-white font-bold py-3 px-8 rounded-lg shadow hover:bg-wood-medium w-full max-w-xs">Start Test</button>
     </div>
@@ -89,7 +89,7 @@ let studentNummer = "";
                     situations = result.data;
                     
                     // Schud de array (optioneel, maar leuk voor de test!)
-                    // situations.sort(() => Math.random() - 0.5); 
+                    situations.sort(() => Math.random() - 0.5); 
 
                     startBtn.innerText = "Start Test";
                     startBtn.disabled = false;
